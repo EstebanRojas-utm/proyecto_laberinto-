@@ -1,0 +1,17 @@
+# Ignorar dependencias
+venv/
+
+# Ignorar archivos de caché
+__pycache__/
+*.pyc
+
+# Ignorar archivos de compilación de Haskell
+dist-newstyle/
+
+
+
+
+
+
+
+
